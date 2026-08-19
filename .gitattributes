@@ -1,0 +1,7 @@
+* text=auto
+
+# Shell scripts must keep LF endings or bash/macOS refuses to run them
+*.sh text eol=lf
+
+# Windows batch files need CRLF
+*.bat text eol=crlf
